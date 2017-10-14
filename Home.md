@@ -14,3 +14,10 @@ Komennon alkuosa kertoo, mitä tehdään. Tavuviivan jälkeinen osa kertoo, mit�
 * Set  muutetaan objektin ominaisuuksia
 * New  luodaan uusi objekti
 * Remove  poistetaan objekti
+* Import  tuodaan tietoja ulkoisesta lähteestä, esim. tiedostosta
+* Export  viedään tietoja ulkoiseen kohteeseen, esim. tiedostoon
+* Out  lähetetään tiedot näytettäväksi tai tallennettavaksi
+* Write  kaiutetaan tiedot halutussa muodossa, esim. näytölle
+* Read  luetaan syöte, esim. näppäimistöltä
+
+
