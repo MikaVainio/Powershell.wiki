@@ -23,4 +23,10 @@ Komennon alkuosa kertoo, mitä tehdään. Tavuviivan jälkeinen osa kertoo, mit�
 ### Komentosovelmat käsittelevät objekteja
 Lähes kaikki komentosovelmat käsittelevät tai tuottavat objekteja (olioita). Niillä on ominaisuuksia (property) ja metodeja (method) samalla tavoin kuin nykyaikaisissa olio-ohjelmointikielissä. Uutta oliota luotaessa tai olemassaolevaa objektia muutettaessa ominaisuudet annetaan komennon parametreina. Muissa tilanteissa objektin ominaisuude selvitetään komennolla ``Get-Member``. Se listaa objektin ominaisuudet ja metodit.
 
+## Putkittaminen
+Valtaosa pääkäyttäjän tai ylläpitäjän tarvitsemista rutiineista voidaan hoitaa välittämällä komennon tulokset toisen komennon syötteeksi. Menetelmää kutsutaan putkittamiseksi (pipelining). Putkitus tehdään käyttämällä ``|`` merkkiä.
 
+```Powershell
+Get-ADUser -filter * | Get-Member
+```
+Komennon ``Get-ADUser -filter *`` tulokset (ADUser-objektit) lähetetään komennon ``Get-Member`` syötteeksi, jolloin saadaan selville objektien rakenne. Viimeisen komennon tulokset menevät oletuksena Powershell-komentoikkunaan.
