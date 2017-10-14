@@ -10,8 +10,8 @@ Get-ADUser -filter *
 Komennon alkuosa kertoo, mitä tehdään. Tavuviivan jälkeinen osa kertoo, mitä objektia käsitellään. Esimerkin komennolla haetaan (Get) hakemistopalvelimelta käyttäjäobjektin (ADUser) tiedot. Komennolle on annettu parametri ``-filter *``, jonka avulla on suodatettu tulosjoukkoon kaikki käyttäjät.
 
 ### Tavallisimmat komentojen alkuosat
-* Get  haetaan objektin tiedot
-* Set  muutetaan objektin ominaisuuksia
+* ``Get``  haetaan objektin tiedot
+* ``Set``  muutetaan objektin ominaisuuksia
 * New  luodaan uusi objekti
 * Remove  poistetaan objekti
 * Import  tuodaan tietoja ulkoisesta lähteestä, esim. tiedostosta
