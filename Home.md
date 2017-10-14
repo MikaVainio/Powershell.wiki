@@ -38,10 +38,12 @@ Get-ADUser -filter * | Get-Member | Out-GridView
 PowerShell käsittelee pääasiassa objekteja, jotka voivat sisältää eri tietotyyppeihin kuuluvia omimaisuuksia. Tästä syystä muuttujien tietotyyppejä ei yksinkertaisimmissa skripteissä tarvitse määritellä, vaan tietotyyppinä on oletuksena objekti. Koska skriptejä ei käännetä konekieliseksi ohjelmaksi, muistinvarauksesta ei tarvitse myöskään huolehtia tietotyyppejä määrittelemällä. Tarvittaessa tietotyyppi voidaan määritellä. Kaikki muuttujat alkavat ``$`` merkillä. Kun muuttujaa käytetään ensimmäisen kerran sille on annettava arvo sijoituslauseessa.
 
 ```Powershell
-$PääKäyttäjä = Get-ADUser -Identity "Administrator"
+$PääKäyttäjä = Get-ADUser -Identity "Administrator" # Muuttujan arvona ADUser-objekti
+$Sukunimi = $PääKäyttäjä.Surname # Muuttujan arvona ADUser-objektin Surname-ominaisuuden arvo
+$[String]Osoite = "Eeronkuja 3, 21200 RAISIO" # Muuttujan arvona vakioteksti, tietotyypiksi määritelty merkkijono
 ```
 
 ## Powershell tuo Unixin kaltaisen ympäristön Windows-maailmaan
-Unix-laitteistoissa kaikki käyttöjärjestelmän komponentit ovat tiedostoja tai hakemistoja. Powershell pyrkii jäljittelemään tätä rakennetta. PowerShell Drive Providers näyttää mm. rekisterin, varmenteet ja ympäristömuutujat levyasemien kaltaisina rakenteina. Rakenne selviää käyttämällä komentoa ``Get-PSDrive``.
+Unix-laitteistoissa kaikki käyttöjärjestelmän komponentit ovat tiedostoja tai hakemistoja. Powershell pyrkii jäljittelemään tätä rakennetta. PowerShell Drive Providers näyttää mm. rekisterin, varmenteet ja ympäristömuutujat levyasemien kaltaisina rakenteina. Ne voidaan selvittää käyttämällä komentoa ``Get-PSDrive``.
 
 Osaa Unix-komennoista voi myös käyttää, koska monille käyttöjärjestelmän perustoimintoja suorittaville komentosovelmille on tehty Unix-komennon mukaan nimetty **alias**. Esimerkiksi hakemistolistauksiin käytettävällä komentosovelmalla ``Get-ChildItem`` on alias ``ls`` vastaavan Unix-komennon mukaan nimettynä. Myös tärkeimmillä komentotulkin ja DOS-käyttöjärjestelmän komennoille on tehty vastaavat aliakset. ``DIR`` on toinen ``Get-ChildItem`` komentosovelman alias. Käyttäjä voi halutessaan luoda omia aliaksia kometosovelmille. Käytössä olevat aliakset voi selvittää ``Get-Alias`` komennolla.
