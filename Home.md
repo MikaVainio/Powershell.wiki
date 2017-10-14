@@ -49,7 +49,7 @@ Rakenteellisia tietotyyppejäkään ei tarvitse erikseen määritellä, vaan Pow
 ```Powershell
 # Monta ADUser-objektia muuttujaan --> vektori
 $Käyttäjät = Get-ADUser -Filter *
-# Annetaan muuttujalle useampi arvo
+# Annetaan muuttujalle useampi arvo --> vektori
 $Palvelimet = "DC1", "DC2", "SQLServer1"
 ```
 ## Powershell tuo Unixin kaltaisen ympäristön Windows-maailmaan
