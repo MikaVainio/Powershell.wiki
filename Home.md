@@ -3,10 +3,11 @@
 PowerShell on Windows-pohjaisten tietojärjestelmien pääkäyttäjille ja ylläpitäjille tarkoitettu komentoympäristö (shell). Se perustuu pieniin komentosovelmiin (commandlet) ja yksinkertaisiin perusohjelmointirakenteisiin. Sen tarkoituksena on mahdollistaa pienten ohjelmien (skriptien) rakentaminen Unix- ja Linux-järjestelmien shell skriptien tapaan. Siinä ei ole vakiintunutta komentokantaa, vaan käyttöjärjestelmän ja erilaisten sovellusten mukana tulevia moduleja käyttämällä päästään suorittamaan samoja toimintoja, kuin vastaavilla graafisen käyttöliittymän työkaluilla. 
 
 ## Komentosovelmat
-Sovelmat muistuttavat Unix-komentoja. Niillä on yleensä useita parametrja, joiden nimen alussa on ``-`` merkki. Parametrien nimet ovat kuitenkin monikirjaimisia ja yleensä melko selkeästi ymmärrettäviä.
+Sovelmat muistuttavat Unix-komentoja. Niillä on yleensä useita parametrja, joiden nimen alussa on ``-`` merkki. Parametrien nimet ovat kuitenkin monikirjaimisia ja yleensä melko selkeästi ymmärrettäviä. Jatkossa komentosovelmasta käytetään yksinkertaisesti termiä komento.
 ```Powershell
 Get-ADUser -filter *
 ```
+Komennon alkuosa kertoo, mitä tehdään. Tavuviivan jälkeinen osa kertoo, mitä objektia käsitellään. Esimerkin komennolla haetaan (Get) hakemistopalvelimelta käyttäjäobjektin (ADUser)
 ``
 Get-ChildItem
 ``
