@@ -20,4 +20,7 @@ Komennon alkuosa kertoo, mitä tehdään. Tavuviivan jälkeinen osa kertoo, mit�
 * ``Write``  kaiutetaan tiedot halutussa muodossa, esim. näytölle
 * ``Read``  luetaan syöte, esim. näppäimistöltä
 
+### Komentosovelmat käsittelevät objekteja
+Lähes kaikki komentosovelmat käsittelevät tai tuottavat objekteja (olioita). Niillä on ominaisuuksia (property) ja metodeja (method) samalla tavoin kuin nykyaikaisissa olio-ohjelmointikielissä. Uutta oliota luotaessa tai olemassaolevaa objektia muutettaessa ominaisuudet annetaan komennon parametreina. Muissa tilanteissa objektin ominaisuude selvitetään komennolla ``Get-Member``. Se listaa objektin ominaisuudet ja metodit.
+
 
