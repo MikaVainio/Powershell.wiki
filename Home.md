@@ -39,8 +39,8 @@ PowerShell käsittelee pääasiassa objekteja, jotka voivat sisältää eri tiet
 
 ```Powershell
 $PääKäyttäjä = Get-ADUser -Identity "Administrator" # Muuttujan arvona ADUser-objekti
-$Sukunimi = $PääKäyttäjä.Surname # Muuttujan arvona ADUser-objektin Surname-ominaisuuden arvo
-$[String]Osoite = "Eeronkuja 3, 21200 RAISIO" # Muuttujan arvona vakioteksti, tietotyypiksi määritelty merkkijono
+$Sukunimi = $PääKäyttäjä.Surname # Muuttujan arvona ADUser-objektin Surname-ominaisuus
+[String]$Osoite = "Eeronkuja 3, 21200 RAISIO" # Muuttujan arvona vakioteksti, tietotyypiksi määritelty merkkijono
 ```
 
 ## Powershell tuo Unixin kaltaisen ympäristön Windows-maailmaan
