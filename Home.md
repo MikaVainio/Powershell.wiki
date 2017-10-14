@@ -29,4 +29,8 @@ Valtaosa pääkäyttäjän tai ylläpitäjän tarvitsemista rutiineista voidaan 
 ```Powershell
 Get-ADUser -filter * | Get-Member
 ```
-Komennon ``Get-ADUser -filter *`` tulokset (ADUser-objektit) lähetetään komennon ``Get-Member`` syötteeksi, jolloin saadaan selville objektien rakenne. Viimeisen komennon tulokset menevät oletuksena Powershell-komentoikkunaan.
+Komennon ``Get-ADUser -filter *`` tulokset (ADUser-objektit) lähetetään komennon ``Get-Member`` syötteeksi, jolloin saadaan selville objektien rakenne. Viimeisen komennon tulokset menevät oletuksena Powershell-komentoikkunaan. Tuloksia voi putkittaa edelleen uusille komennoille, esimerkiksi edellisen esimerkin tulokset graafisen käyttöliittymän taulukkoon.
+
+```Powershell
+Get-ADUser -filter * | Get-Member | Out-GridView
+```
