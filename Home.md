@@ -38,7 +38,6 @@ Get-ADUser -filter * | Get-Member | Out-GridView
 PowerShell käsittelee pääasiassa objekteja, jotka voivat sisältää eri tietotyyppeihin kuuluvia omimaisuuksia. Tästä syystä muuttujien tietotyyppejä ei yksinkertaisimmissa skripteissä tarvitse määritellä, vaan tietotyyppinä on oletuksena objekti. Koska skriptejä ei käännetä konekieliseksi ohjelmaksi, muistinvarauksesta ei tarvitse myöskään huolehtia tietotyyppejä määrittelemällä. Tarvittaessa tietotyyppi voidaan määritellä. Kaikki muuttujat alkavat ``$`` merkillä. Kun muuttujaa käytetään ensimmäisen kerran sille on annettava arvo sijoituslauseessa.
 
 ```Powershell
-
 # Muuttujan arvona ADUser-objekti käyttäjästä Administrator
 $PääKäyttäjä = Get-ADUser -Identity "Administrator"
 # Muuttujan arvona ADUser-objektin Surname-ominaisuus Pääkäyttäjä-muuttujasta poimittuna 
@@ -46,7 +45,13 @@ $Sukunimi = $PääKäyttäjä.Surname
 # Muuttujan arvona vakioteksti, tietotyypiksi määritelty merkkijono (string)
 [String]$Osoite = "Eeronkuja 3, 21200 RAISIO" 
 ```
-
+Rakenteellisia tietotyyppejäkään ei tarvitse erikseen määritellä, vaan PowerShell-tulkki osaa rakentaa ne sijoituslauseen perusteella:
+```Powershell
+# Monta ADUser-objektia muuttujaan --> vektori
+$Käyttäjät = Get-ADUser -Filter *
+# Annetaan muuttujalle useampi arvo
+$Palvelimet = "DC1", "DC2", "SQLServer1"
+```
 ## Powershell tuo Unixin kaltaisen ympäristön Windows-maailmaan
 Unix-laitteistoissa kaikki käyttöjärjestelmän komponentit ovat tiedostoja tai hakemistoja. Powershell pyrkii jäljittelemään tätä rakennetta. PowerShell Drive Providers näyttää mm. rekisterin, varmenteet ja ympäristömuutujat levyasemien kaltaisina rakenteina. Ne voidaan selvittää käyttämällä komentoa ``Get-PSDrive``.
 
