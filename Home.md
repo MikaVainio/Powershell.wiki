@@ -47,7 +47,7 @@ $Sukunimi = $PääKäyttäjä.Surname
 ```
 Rakenteellisia tietotyyppejäkään ei tarvitse erikseen määritellä, vaan PowerShell-tulkki osaa rakentaa ne sijoituslauseen perusteella:
 ```Powershell
-# Monta ADUser-objektia muuttujaan --> vektori
+# Komento palauttaa monta ADUser-objektia muuttujaan --> vektori
 $Käyttäjät = Get-ADUser -Filter *
 # Annetaan muuttujalle useampi arvo --> vektori
 $Palvelimet = "DC1", "DC2", "SQLServer1"
