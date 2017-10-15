@@ -1,1 +1,1 @@
-Welcome to the Powershell wiki!
+Tämä repositorio on tarkoitettu Windows-pohjaisten tietojärjestelmien pääkäyttäjille ja ylläpitäjille, jotka ovat kiinostuneet PowerShell-pohjaiseen hallintaan siirtymisestä. Tarkoituksena on antaa yleiskuva PowerShell-komentosovelmien (Commandlet) käytöstä ja omien skriptien luomisesta. Kohderyhmäksi on ajateltu lähinnä aloittelevia järjestelmätuen tehtävissä työskenteleviä ylläpitäjiä. C#-ohjelmoijat tai muut omien komentosovelmien tai modulien luomisesta kiinnostuneet eivät kuulu kohderyhmään.
